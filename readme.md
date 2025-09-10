@@ -1,1 +1,2 @@
-Day 2 of the Open Source Challenge
+Day 3 of the Open Source Challenge
+Trying to use git pull,push,remote add,remote remove commands
